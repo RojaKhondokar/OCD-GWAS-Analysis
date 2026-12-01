@@ -1,0 +1,3 @@
+Gencode Id,Gene Symbol,Variant Id,SNP Id,P-Value,NES,Tissue
+ENSG00000171045.16,TSNARE1,chr8_142235609_A_G_b38,rs13262595,5.9e-07,-0.19,Pancreas
+ENSG00000171045.16,TSNARE1,chr8_142235609_A_G_b38,rs13262595,2.2e-06,0.15,Adipose - Subcutaneous

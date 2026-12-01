@@ -1,0 +1,4 @@
+SNP,Location,REF,ALT,Gene,Consequence,Impact,Biotype
+rs10098073,8:143309504,C,A,TSNARE1,intron_variant,MODIFIER,protein_coding
+rs4129585,8:143312933,A,C,TSNARE1,intron_variant,MODIFIER,protein_coding
+rs13262595,8:143316970,A,G,TSNARE1,intron_variant,MODIFIER,protein_coding
