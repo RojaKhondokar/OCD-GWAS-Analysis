@@ -1,45 +1,49 @@
 # AI Usage Documentation
 
-## Project
-Identification and Functional Annotation of OCD-Associated Variants Using Published GWAS Summary Statistics
-
 ## AI Tool Used
-ChatGPT (OpenAI)
 
-## Purpose of AI Assistance
+OpenAI (ChatGPT) 
 
-ChatGPT was used as a supporting tool during the development of this computational genomics project.
+## Areas of AI Assistance
 
-### 1. Project Planning
-AI assistance was used to refine the research question, organize the methodology and identify appropriate computational approaches.
+### Project Planning
 
-### 2. Python Programming
-ChatGPT assisted with writing and explaining Python code for analyzing GWAS summary statistics in Google Colab.
+- Development and refinement of the research question.
+- Identification of publicly available OCD GWAS summary statistics.
 
-Assistance included:
-- Reading compressed GWAS data using pandas.
-- Checking data quality and identifying invalid records.
-- Filtering SNPs using genome-wide significance thresholds.
-- Generating Manhattan and Q-Q plots.
-- Calculating the genomic inflation factor.
+### Programming and Computational Analysis
 
-### 3. Troubleshooting
-ChatGPT helped interpret error messages, troubleshoot computational steps, and identify alternative annotation resources when Ensembl VEP was unavailable.
+- Generation and explanation of Python code.
+- Dataset inspection and quality-control procedures.
+- Identification of genome-wide significant SNPs.
+- Generation of Manhattan and Q-Q plots.
+- Troubleshooting of programming errors.
+- Comparison of results with published GWAS findings.
 
-### 4. Results Interpretation
-AI assistance was used to explain statistical results, identify limitations, and interpret preliminary functional annotations obtained from NCBI dbSNP.
+### Functional Annotation
 
-## Verification of AI-Assisted Outputs
+- Guidance in using NCBI dbSNP and Ensembl Variant Effect Predictor.
+- Retrieval of reference and alternative alleles through the Ensembl REST API.
+- Preparation of VCF-formatted variant input.
+- Processing and summarization of Ensembl VEP results.
+- Filtering and interpretation of TSNARE1-associated eQTL and sQTL results.
 
-AI-generated code was executed in Google Colab, and its outputs were inspected during the analysis.
+### Scientific Interpretation
 
-The number of significant SNPs, quality-control results, p-values, odds ratios, and genomic inflation factor were checked against the notebook's computational outputs.
+- Identification of relevant scientific literature.
+- Discussion of potential RNA-processing mechanisms and their relevance to OCD.
+- Identification of analytical limitations and distinction between association and causation.
 
-Functional annotations were examined using NCBI dbSNP records. Interpretations were limited to the available evidence, and statistical associations were not treated as proof of causality.
+### Report Preparation and Documentation
 
-## Data Privacy and Ethical Considerations
+- Assistance with drafting, revising, and organizing the research proposal, draft report, and final report.
+- Guidance in organizing the GitHub repository and supporting files.
+  
 
-Only publicly available GWAS summary statistics were analyzed. No individual-level participant records or personally identifiable genetic information were used.
+## Verification and Research Responsibility
 
-AI was used to support computational work, not to replace verification of results.
+Computational analyses were executed in Google Colab. Numerical findings were checked against notebook outputs, while functional annotations were examined using NCBI dbSNP, Ensembl VEP, and GTEx.
 
+AI assistance was not treated as a primary scientific data source. Publicly available GWAS summary statistics, biological databases, and published scientific literature were used as the sources of research evidence.
+
+The biological interpretations were presented as potential mechanisms rather than established causal relationships.
