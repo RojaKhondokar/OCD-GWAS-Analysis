@@ -95,6 +95,7 @@ These findings suggest a potential mechanism involving RNA processing, although 
 
 - `README.md` — Project overview and reproducibility instructions.
 - `ai_usage.md` — Documentation of AI assistance.
+- `environment.yml` — Software dependencies and versions for computational reproducibility.
 
 ## Reproducing the Analysis
 
